@@ -14,16 +14,14 @@ function CartContent({ cartItems, onRemove, onQuantityChange }) {
 
     return (
         <div className="cart-content">
-
-            {cartItems.map((item) => (
+            {cartItems.map((item, index) => (
                 <CartItem
-                    key={item.id}
+                    key={`${item.id}-${index}`}
                     cartItem={item}
                     onRemove={onRemove}
                     onQuantityChange={onQuantityChange}
                 />
             ))}
-
         </div>
     );
 }

@@ -33,7 +33,7 @@ function Cart() {
 
         const updatedCart = cartItems.map((item) =>
             item.id === id
-                ? { ...item, quantity: newQuantity }
+                ? { ...item, quantity: newQuantity  }
                 : item
         );
 

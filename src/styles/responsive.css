@@ -69,7 +69,7 @@
 
 /* 
    2. IPAD / TABLET SHOP RESPONSIVE
- */
+*/
 
 @media (min-width: 768px) and (max-width: 1024px) {
 
@@ -91,7 +91,7 @@
 
 /* 
    3. MOBILE RESPONSIVE (MAX 767px)
- */
+*/
 
 @media (max-width: 767px) {
 
@@ -185,29 +185,48 @@
         padding: 20px 0;
     }
 
-    .cart-product-image {
-        width: 100%;
-        height: 220px;
-    }
-
-    .cart-product-details {
-        padding: 15px;
-    }
-
     .cart-item {
+        display: grid !important;
+        grid-template-columns: 85px minmax(0, 1fr);
         gap: 12px !important;
+        align-items: start !important;
         padding: 12px !important;
-        flex-wrap: wrap;
+        box-sizing: border-box;
     }
 
     .cart-item-image {
+        grid-column: 1;
+        grid-row: 1 / 3;
         width: 85px;
         height: 85px;
         min-width: 85px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .cart-item > .flex-grow-1 {
+        grid-column: 2;
+        min-width: 0;
     }
 
     .cart-item h5 {
         font-size: 16px;
+        overflow-wrap: break-word;
+    }
+
+    .cart-item p {
+        font-size: 14px;
+        overflow-wrap: break-word;
+    }
+
+    .cart-item > .text-end {
+        grid-column: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        text-align: left !important;
+        flex-wrap: wrap;
     }
 
     .cart-summary {
@@ -378,7 +397,7 @@
 
 /* 
    4. SMALL MOBILE (MAX 575px)
- */
+*/
 
 @media (max-width: 575px) {
 
@@ -471,20 +490,18 @@
     }
 
 
-    /* Cart Page */
-
-    .cart-product-image {
-        height: 180px;
-    }
+    /* Cart Page - Small Mobile */
 
     .cart-item {
-        align-items: flex-start !important;
+        grid-template-columns: 70px minmax(0, 1fr);
+        gap: 10px !important;
+        padding: 10px !important;
     }
 
     .cart-item-image {
-        width: 75px;
-        height: 75px;
-        min-width: 75px;
+        width: 70px;
+        height: 70px;
+        min-width: 70px;
     }
 
     .cart-item h5 {
@@ -493,6 +510,19 @@
 
     .cart-item p {
         font-size: 13px;
+    }
+
+    .cart-item > .text-end h6 {
+        font-size: 14px;
+    }
+
+    .cart-item > .text-end button {
+        font-size: 12px;
+        padding: 6px 9px;
+    }
+
+    .cart-summary {
+        padding: 18px !important;
     }
 
 
@@ -553,7 +583,7 @@
 /* 
    6. CORPORATE GIFTS - SIGNATURE PICKS
    EQUAL BUTTON ALIGNMENT
- */
+*/
 
 .top-card .signature-card {
     align-items: stretch !important;
@@ -595,7 +625,7 @@
 /*
    7. CORPORATE GIFTS - HOW IT WORKS
    MOBILE CARDS
- */
+*/
 
 @media (max-width: 480px) {
 
