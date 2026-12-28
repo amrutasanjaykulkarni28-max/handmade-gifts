@@ -1,0 +1,26 @@
+
+
+:root {
+  --brand: #7a1f3d;
+  --brand-light: #fde8ee;
+}
+
+.navbar-brand {
+  color: var(--brand) !important;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  color: #444;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: var(--brand);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand);
+  border-bottom: 2px solid var(--brand);
+}

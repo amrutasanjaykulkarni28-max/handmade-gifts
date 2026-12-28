@@ -1,0 +1,634 @@
+
+/* 
+   1. TABLET RESPONSIVE (MAX 991px)
+*/
+
+@media (max-width: 991px) {
+
+    /* Navbar */
+    .site-navbar .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    /* Home Page */
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .hero-description {
+        font-size: 1.05rem;
+    }
+
+    /* About Page */
+    .about-banner {
+        height: 250px;
+    }
+
+    .about-story-img {
+        height: 350px;
+    }
+
+    /* Shop Page */
+    .product-image {
+        height: 210px;
+    }
+
+    /* Corporate Gifts */
+    .category-card img,
+    .signature-card img {
+        height: 200px;
+    }
+
+    .top-card .row.p-4 img {
+        height: 350px;
+    }
+
+    .top-card .display-4 {
+        font-size: 2.5rem;
+    }
+
+    .top-card .category-card img,
+    .top-card .signature-card img {
+        height: 200px;
+    }
+
+    .top-card .container.rounded-3 {
+        padding: 30px !important;
+    }
+
+    /* Contact Page */
+    .contact-heading {
+        font-size: 36px;
+    }
+}
+
+
+/* 
+   2. IPAD / TABLET SHOP RESPONSIVE
+ */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .shop-card-buttons {
+        gap: 5px;
+    }
+
+    .shop-card-buttons button {
+        font-size: 12px;
+        padding: 10px 3px;
+        white-space: normal;
+    }
+
+    .shop-card-buttons i {
+        margin-right: 2px;
+    }
+}
+
+
+/* 
+   3. MOBILE RESPONSIVE (MAX 767px)
+ */
+
+@media (max-width: 767px) {
+
+    /* Common Headings */
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+
+    /* Navbar */
+
+    .site-navbar .navbar-collapse {
+        padding: 12px 0;
+    }
+
+    .site-navbar .nav-link {
+        padding: 10px 5px;
+    }
+
+
+    /* Home Page */
+
+    .hero {
+        min-height: 350px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 40px 15px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        gap: 12px;
+    }
+
+    .hero-buttons .btn {
+        padding: 11px 16px;
+        font-size: 14px;
+    }
+
+    .category-card img,
+    .signature-card img {
+        height: 200px;
+    }
+
+
+    /* About Page */
+
+    .about-banner {
+        height: 220px;
+    }
+
+    .about-story-img {
+        height: 280px;
+    }
+
+
+    /* Shop Page */
+
+    .filter-sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .product-image {
+        height: 230px;
+        max-width: 100%;
+    }
+
+
+    /* Cart Page */
+
+    .cart-section {
+        padding: 20px 0;
+    }
+
+    .cart-product-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .cart-product-details {
+        padding: 15px;
+    }
+
+    .cart-item {
+        gap: 12px !important;
+        padding: 12px !important;
+        flex-wrap: wrap;
+    }
+
+    .cart-item-image {
+        width: 85px;
+        height: 85px;
+        min-width: 85px;
+    }
+
+    .cart-item h5 {
+        font-size: 16px;
+    }
+
+    .cart-summary {
+        margin-top: 15px;
+    }
+
+
+    /* Contact Page */
+
+    .contact-section {
+        padding: 40px 0;
+    }
+
+    .contact-heading {
+        font-size: 30px;
+    }
+
+    .contact-info {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contact-form-card {
+        padding: 20px;
+    }
+
+
+    /* Corporate Gifts Page */
+
+    .corporate-quote {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .signature-card h5 {
+        font-size: 15px;
+        min-height: 40px;
+    }
+
+
+    /* Corporate Gifts - Hero */
+
+    .top-card .container:first-child {
+        padding: 20px 15px;
+    }
+
+    .top-card .row.p-4 {
+        padding: 18px !important;
+    }
+
+    .top-card .row.p-4 img {
+        height: 260px;
+    }
+
+    .top-card .display-4 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .top-card .hero-description {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .top-card .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .top-card .hero-buttons .btn {
+        width: 100%;
+        margin: 0 !important;
+        font-size: 15px;
+    }
+
+
+    /* Corporate Gifts - Categories */
+
+    .top-card .category-card,
+    .top-card .signature-card {
+        padding: 15px;
+    }
+
+    .top-card .category-card h3,
+    .top-card .signature-card h3 {
+        font-size: 26px;
+        padding: 15px 0 !important;
+    }
+
+    .top-card .category-card .col-md-3,
+    .top-card .signature-card .col-md-3 {
+        padding: 8px;
+    }
+
+    .top-card .category-card img {
+        height: 155px;
+    }
+
+    .top-card .category-card h5 {
+        font-size: 15px;
+    }
+
+    .top-card .category-card p {
+        font-size: 13px;
+    }
+
+
+    /* Corporate Gifts - Signature Picks */
+
+    .top-card .signature-card img {
+        height: 160px;
+    }
+
+    .top-card .signature-card h5 {
+        font-size: 14px;
+        min-height: 48px;
+    }
+
+    .top-card .signature-card .corporate-quote {
+        min-height: 40px;
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+
+
+    /* Corporate Gifts - How It Works */
+
+    .top-card .container.rounded-3 {
+        padding: 25px 15px !important;
+    }
+
+    .top-card .container.rounded-3 h3 {
+        font-size: 26px;
+    }
+
+
+    /* Corporate Enquiry Form */
+
+    #corporate-enquiry {
+        padding: 25px 15px !important;
+    }
+
+    #corporate-enquiry h3 {
+        font-size: 25px;
+    }
+
+    #corporate-enquiry .card {
+        padding: 18px !important;
+    }
+
+    #corporate-enquiry form > div {
+        width: 100%;
+    }
+
+    #corporate-enquiry button {
+        margin: 5px 5px 5px 0 !important;
+    }
+
+
+    /* Footer */
+
+    footer {
+        text-align: center;
+    }
+}
+
+
+/* 
+   4. SMALL MOBILE (MAX 575px)
+ */
+
+@media (max-width: 575px) {
+
+    /* Common Headings */
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+
+    /* Home Page */
+
+    .hero {
+        min-height: 300px;
+    }
+
+    .hero-title {
+        font-size: 1.9rem;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 85%;
+    }
+
+
+    /* About Page */
+
+    .about-banner {
+        height: 180px;
+    }
+
+    .about-story-img {
+        height: 230px;
+    }
+
+
+    /* Shop Page */
+
+    .product-image {
+        height: 200px;
+    }
+
+
+    /* Corporate Gifts */
+
+    .category-card img,
+    .signature-card img {
+        height: 150px;
+    }
+
+    .signature-card h5 {
+        font-size: 14px;
+        min-height: 42px;
+        text-align: center;
+    }
+
+    .corporate-quote {
+        width: 100%;
+        padding: 8px 4px;
+        font-size: 12px;
+    }
+
+
+    /* Contact Page */
+
+    .contact-heading {
+        font-size: 26px;
+    }
+
+    .contact-info,
+    .contact-form-card {
+        padding: 15px;
+    }
+
+
+    /* Cart Page */
+
+    .cart-product-image {
+        height: 180px;
+    }
+
+    .cart-item {
+        align-items: flex-start !important;
+    }
+
+    .cart-item-image {
+        width: 75px;
+        height: 75px;
+        min-width: 75px;
+    }
+
+    .cart-item h5 {
+        font-size: 14px;
+    }
+
+    .cart-item p {
+        font-size: 13px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 20px 10px;
+    }
+}
+
+
+/* 
+   5. CORPORATE GIFTS - SMALL MOBILE
+   MAX 400px
+*/
+
+@media (max-width: 400px) {
+
+    .top-card .row.p-4 img {
+        height: 220px;
+    }
+
+    .top-card .display-4 {
+        font-size: 1.75rem;
+    }
+
+    .top-card .category-card img {
+        height: 125px;
+    }
+
+    .top-card .signature-card img {
+        height: 135px;
+    }
+
+    .top-card .signature-card h5 {
+        font-size: 13px;
+    }
+
+    #corporate-enquiry button {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+
+    /* Shop Buttons */
+
+    .shop-card-buttons {
+        gap: 5px;
+    }
+
+    .shop-card-buttons button {
+        font-size: 12px;
+        padding: 10px 3px;
+    }
+}
+
+
+/* 
+   6. CORPORATE GIFTS - SIGNATURE PICKS
+   EQUAL BUTTON ALIGNMENT
+ */
+
+.top-card .signature-card {
+    align-items: stretch !important;
+}
+
+.top-card .signature-card .col-md-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.top-card .signature-card .col-md-3 img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.top-card .signature-card .col-md-3 h5 {
+    min-height: 52px;
+    line-height: 1.4;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.top-card .signature-card .corporate-quote {
+    width: 100%;
+    min-height: 45px;
+    margin-top: auto !important;
+    margin-bottom: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    white-space: nowrap;
+}
+
+
+/*
+   7. CORPORATE GIFTS - HOW IT WORKS
+   MOBILE CARDS
+ */
+
+@media (max-width: 480px) {
+
+    /* Class-based layout */
+
+    .how-it-works .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .how-it-works .row > div {
+        width: 100%;
+    }
+
+    .how-it-works .card {
+        width: 100%;
+        height: 100%;
+        min-height: 180px;
+    }
+
+
+    /* Existing Bootstrap container layout */
+
+    .container.py-5.align-items-center.rounded-3.border.shadow-lg > .row.g-4 > div {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        display: flex;
+    }
+
+    .container.py-5.align-items-center.rounded-3.border.shadow-lg > .row.g-4 > div .card {
+        width: 100%;
+        min-width: 100%;
+        box-sizing: border-box;
+    }
+}
