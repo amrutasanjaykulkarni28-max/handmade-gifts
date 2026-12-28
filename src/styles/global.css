@@ -314,7 +314,18 @@ body {
     border-color: var(--brand);
     box-shadow: 0 0 0 0.2rem rgba(122, 31, 61, 0.12);
 }
-
+.contact-btn{
+  background: #920612;
+  color: #FFF8F0;
+  border: none;
+  padding: 12px 30px;
+}
+.contact-btn:hover{
+  background-color: #4f194f;
+  color: #FFFFFF;
+  transform: translate(-3px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
 
 /* 
    PRODUCT IMAGES
